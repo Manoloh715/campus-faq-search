@@ -1,0 +1,21 @@
+query_id,query,relevant_ids
+Q01,What does a deferred admissions decision mean?,6
+Q02,How can I appeal a first-year admission rejection?,8
+Q03,How long does an admission appeal take to process?,11;22
+Q04,When will I hear back if I join the admissions waitlist?,28
+Q05,Do I have to pay for a campus tour?,42
+Q06,How can I cancel a campus tour reservation?,44
+Q07,Where should visitors park on campus?,54
+Q08,Can my parents come along on a campus visit?,43
+Q09,What should I do if I cannot activate my NetID?,70;171
+Q10,Is there a fee to accept a freshman admission offer?,69
+Q11,When will I learn who my roommate is?,76;177
+Q12,How do I add a minor or pursue a double major?,77;178
+Q13,When should I expect my first fall tuition bill?,89;185
+Q14,Can I pay tuition in installments?,87
+Q15,Where can I check the status of my freshman application?,93
+Q16,How can I change my second-choice major before decisions are released?,128
+Q17,Do first-year applicants have to submit SAT scores?,150;158
+Q18,Where can international admitted students find visa process information?,161
+Q19,What minimum GPA is required for transfer admission?,191
+Q20,How can I find out which of my previous college classes transfer?,182;196

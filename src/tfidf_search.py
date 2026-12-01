@@ -1,11 +1,13 @@
 import math
+from pathlib import Path
 
 import pandas as pd
 
 from preprocess import tokenize
 
 
-df = pd.read_csv("data/fake_faqs.csv")
+data_path = Path(__file__).resolve().parents[1] / "data" / "faqs.csv"
+df = pd.read_csv(data_path)
 
 
 documents = []

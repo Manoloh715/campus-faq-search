@@ -31,8 +31,13 @@ evaluation/
 - queries.csv
 - relevance.csv
 
-## Current Progress
-- BM25 baseline implemented
-- Temporary FAQ dataset created
-- TF-IDF implementation in progress
-- Real FAQ dataset collection in progress
+## Run the Streamlit app
+
+From the project root, with Python 3.11 or newer:
+
+```sh
+python -m pip install -r requirements.txt
+python -m streamlit run app/app.py
+```
+
+Enter a campus question, select BM25 or TF-IDF, and select **Search**. Both methods search `data/faqs.csv` and show up to five ranked matches with their answers and source links.
